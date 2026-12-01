@@ -311,5 +311,22 @@
 
   </main>
 
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').then(function () {
+        return navigator.serviceWorker.ready;
+      }).then(function (registration) {
+        if (navigator.onLine && registration.active) {
+          registration.active.postMessage('REFRESH_ADHKAR');
+        }
+        window.addEventListener('online', function () {
+          if (registration.active) registration.active.postMessage('REFRESH_ADHKAR');
+        });
+      }).catch(function (error) {
+        console.warn('Adhkar offline setup:', error);
+      });
+    }
+  </script>
+
 </body>
 </html>

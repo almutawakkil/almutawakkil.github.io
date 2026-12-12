@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Wird | سياسة الخصوصية — ورد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --border: rgba(0, 0, 0, 0.09);
+      --ink: #1a1a18;
+      --muted: #5c5a54;
+      --accent: #1f6b57;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b1a18;
+        --surface: #22211f;
+        --border: rgba(255, 255, 255, 0.1);
+        --ink: #f2efe8;
+        --muted: #b0aca2;
+        --accent: #4aa58b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 3.5rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.68;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    .top { margin-bottom: 1.5rem; }
+    .top a { color: var(--accent); text-decoration: none; font-size: 0.95rem; margin-inline-end: 1rem; }
+    .top a:hover { text-decoration: underline; }
+    h1 { font-size: 1.75rem; margin: 0.5rem 0 0.25rem; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.25rem; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.4rem 1.55rem;
+      margin-bottom: 1.35rem;
+    }
+    h2 { font-size: 1.15rem; margin: 1.25rem 0 0.45rem; }
+    h2:first-child { margin-top: 0; }
+    p, li { color: var(--muted); }
+    ul { padding-inline-start: 1.25rem; margin: 0.35rem 0 0.75rem; }
+    li { margin-bottom: 0.35rem; }
+    a { color: var(--accent); }
+    .ar { font-family: "Amiri", "Traditional Arabic", serif; direction: rtl; text-align: right; }
+    .ar h2 { font-size: 1.35rem; }
+    .ar p, .ar li { font-size: 1.08rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="top">
+      <a href="../">← Wird — ورد</a>
+      <a href="../support/">Support · الدعم</a>
+      <a href="#arabic">العربية ↓</a>
+    </nav>
+
+    <h1>Privacy Policy</h1>
+    <p class="meta">Wird — ورد (Version 1.0) · Last updated: December 2026</p>
+
+    <section class="card">
+      <h2>Overview</h2>
+      <p>Wird is a free personal Islamic project by Al-Mutawakkil. We do not operate user accounts, developer-run servers, advertising SDKs, analytics, or behavioral tracking.</p>
+
+      <h2>What Stays on Your Device</h2>
+      <p>All personal app data is created and stored strictly locally on your iPhone/iPad:</p>
+      <ul>
+        <li><strong>No GPS / Location Access:</strong> Wird never requests CoreLocation or GPS permissions. Prayer times and Qibla bearings use your manually chosen city from the bundled offline city database.</li>
+        <li><strong>Qur'an Reading & Audio Files:</strong> Last-read/listened positions, bookmarks, Khatmah plans, selected reciter, and appearance/language settings are saved in local device storage. Temporary streaming caches reside in iOS Caches; full offline reciter downloads reside in Application Support (marked excluded from iCloud backups).</li>
+        <li><strong>Adhkār Progress:</strong> Daily repetition counters and reading positions are saved locally and reset automatically by day (and at Fajr for Before-Sleep Adhkār).</li>
+        <li><strong>Prayer Completion & Private Insights:</strong> Prayer checkmarks, optional timing/congregation details, and monthly summaries are stored only in an on-device file (excluded from iCloud backups) and older individual entries are automatically pruned after month rollover and the trailing 15-day window. You may delete all prayer history at any time inside Prayer Insights.</li>
+        <li><strong>Local Reminders:</strong> Prayer, Adhkār, Khatmah, and weekly reflection reminders are scheduled locally using Apple's on-device notification center.</li>
+        <li><strong>Widget Data Sharing (App Group):</strong> Wird and its Home Screen widget share only your selected city, calculation method, and chosen interface language locally via an Apple App Group container.</li>
+      </ul>
+
+      <h2>iOS Device Backups</h2>
+      <p>While prayer insights and offline audio downloads are explicitly excluded from iCloud backups, small standard preferences (such as bookmarks, Khatmah progress, settings, and language preference) stored in standard iOS app preferences may be included if you enable encrypted device/iCloud backups in iOS Settings.</p>
+
+      <h2>Network Requests & Third-Party Hosts</h2>
+      <p>Wird works offline once recitations are downloaded. External network connections occur only in these cases:</p>
+      <ul>
+        <li><strong>Qur'an Audio Streaming & Downloads:</strong> When you stream or download recitations, your device connects directly via HTTPS to third-party public audio hosts (<strong>EveryAyah</strong> and <strong>QuranicAudio</strong>).</li>
+        <li><strong>Optional Announcements Check:</strong> Occasionally (throttled), the app checks <code>almutawakkil.github.io</code> over HTTPS for a static plain-text announcements file, without sending user IDs, prayer/reading history, or device identifiers.</li>
+      </ul>
+      <p>When making those requests, external hosts receive ordinary network metadata required to deliver the response (such as your IP address and the requested file path). Because those hosts are independent third parties, we cannot make guarantees about their server access logging or retention practices.</p>
+
+      <h2>External Website Links & Support Emails</h2>
+      <p>Links in About or Adhkār (such as <code>almutawakkil.github.io</code>) open in Safari subject to the destination website's standard web hosting behavior. If you choose to email us at <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a>, your email address and message content are used solely to read and reply to your inquiry.</p>
+
+      <h2>Deleting Your Data</h2>
+      <p>You can clear Prayer Insights history inside the app, delete downloaded reciters in the Reciter selector, clear bookmarks/Khatmah individually, or delete all app data at once by uninstalling Wird from your device.</p>
+
+      <h2>Contact</h2>
+      <p>For privacy questions: <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a></p>
+    </section>
+
+    <section id="arabic" class="card ar" lang="ar">
+      <h2>سياسة الخصوصية — تطبيق ورد</h2>
+      <p>«ورد» مشروع إسلامي شخصي مجاني من المتوكل، يعمل دون حسابات مستخدمين أو خوادم خاصة بالمطور أو إعلانات أو أدوات تحليل أو تتبع.</p>
+
+      <h2>البيانات المحفوظة على جهازك فقط</h2>
+      <ul>
+        <li><strong>لا توجد صلاحية للموقع الجغرافي:</strong> لا يطلب التطبيق أبدًا إذن GPS؛ بل يحسب المواقيت والقبلة محليًا بناءً على المدينة التي تختارها يدويًا.</li>
+        <li><strong>القرآن والتلاوات:</strong> تُحفظ مواضع القراءة والاستماع والعلامات والختمة والقارئ المفضل محليًا. وتُحفظ التلاوات المحملة بالكامل داخل مجلد خاص بالتطبيق مستثنى من النسخ الاحتياطي لـ iCloud.</li>
+        <li><strong>تقدم الأذكار:</strong> تُحفظ عدادات التكرار وموضع الذكر محليًا على الجهاز فقط.</li>
+        <li><strong>إتمام الصلاة والإحصاءات:</strong> تُحفظ سجلات الصلوات والتفاصيل الاختيارية محليًا في ملف مستثنى من النسخ الاحتياطي السحابي، وتُحذف السجلات الفردية القديمة تلقائيًا بعد تلخيص الشهر، ويمكنك مسح السجل كاملًا في أي وقت.</li>
+        <li><strong>التنبيهات المحلية:</strong> تُجدول جميع التنبيهات محليًا على جهازك فقط دون إشعارات خوادم خارجية.</li>
+        <li><strong>الويدجت (App Group):</strong> يشارك التطبيق مع ويدجت الشاشة الرئيسية فقط اسم المدينة وطريقة الحساب ولغة الواجهة محليًا على الجهاز.</li>
+      </ul>
+
+      <h2>النسخ الاحتياطي في iOS</h2>
+      <p>رغم استثناء سجل إحصاءات الصلاة وملفات الصوت المحملة من النسخ الاحتياطي السحابي، قد تشمل نسخة iOS الاحتياطية الاعتيادية تفضيلاتك البسيطة (مثل العلامات والختمة وإعدادات الواجهة) إذا كنت تفعّل النسخ الاحتياطي على جهازك.</p>
+
+      <h2>الاتصالات الشبكية والجهات الخارجية</h2>
+      <ul>
+        <li><strong>تلاوات القرآن الكريم:</strong> عند الاستماع المتصل أو تحميل قارئ، يتصل جهازك مباشرة بخوادم التلاوة الخارجية (<strong>EveryAyah</strong> و <strong>QuranicAudio</strong>) لجلب ملفات الصوت.</li>
+        <li><strong>ملف التنبيهات النصي:</strong> قد يتحقق التطبيق أحيانًا (بشكل متباعد) عبر HTTPS من ملف إعلانات نصي على <code>almutawakkil.github.io</code> دون إرسال أي معرفات شخصية أو سجل قراءة أو صلاة.</li>
+      </ul>
+      <p>تتلقى تلك الخوادم بيانات طلب الشبكة المعتادة اللازمة لإرسال الملفات (مثل عنوان الشبكة ومسار الملف المطلوب)، ولأنها جهات مستقلة فلا نتحكم في سجلات خوادمها.</p>
+
+      <h2>الروابط الخارجية والمراسلات والحذف</h2>
+      <p>تفتح الروابط الخارجية عبر Safari. وإذا راسلتنا على <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a>، نستخدم رسالتك للرد على استفسارك فقط. ويمكنك حذف جميع البيانات بإلغاء تثبيت التطبيق أو مسحها من داخله.</p>
+    </section>
+  </main>
+</body>
+</html>

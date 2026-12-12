@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Wird | الدعم الفني — ورد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --border: rgba(0, 0, 0, 0.09);
+      --ink: #1a1a18;
+      --muted: #5c5a54;
+      --accent: #1f6b57;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b1a18;
+        --surface: #22211f;
+        --border: rgba(255, 255, 255, 0.1);
+        --ink: #f2efe8;
+        --muted: #b0aca2;
+        --accent: #4aa58b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 3.5rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main { max-width: 760px; margin: 0 auto; }
+    .top { margin-bottom: 1.25rem; }
+    .top a { color: var(--accent); text-decoration: none; font-size: 0.95rem; margin-inline-end: 1rem; }
+    .top a:hover { text-decoration: underline; }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 1.5rem;
+    }
+    .icon {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+    }
+    h1 { font-size: 1.7rem; margin: 0; }
+    .sub { color: var(--muted); margin: 0.15rem 0 0; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 { font-size: 1.15rem; margin: 0 0 0.75rem; }
+    h3 { font-size: 1rem; margin: 1rem 0 0.25rem; }
+    p { color: var(--muted); margin: 0 0 0.65rem; }
+    a { color: var(--accent); }
+    .ar { font-family: "Amiri", "Traditional Arabic", serif; direction: rtl; text-align: right; }
+    .ar h2 { font-size: 1.35rem; }
+    .ar h3 { font-size: 1.15rem; }
+    .ar p { font-size: 1.08rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav class="top">
+      <a href="../">← Wird — ورد</a>
+      <a href="../privacy/">Privacy Policy · سياسة الخصوصية</a>
+      <a href="#arabic">العربية ↓</a>
+    </nav>
+
+    <div class="header">
+      <img class="icon" src="../icon.png" alt="Wird App Icon">
+      <div>
+        <h1>Wird Support — <span class="ar">دعم ورد</span></h1>
+        <p class="sub">Contact: <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a></p>
+      </div>
+    </div>
+
+    <section class="card">
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>How do I select my city?</h3>
+      <p>Open the <strong>Prayer</strong> tab and tap the city pill inside the main countdown card to search and select your city offline. No GPS permission is required.</p>
+
+      <h3>How do I enable prayer notifications?</h3>
+      <p>Allow notifications when prompted on first launch, or open <strong>Prayer → Settings (gear icon)</strong> to toggle individual prayer start, urgency, adhkār, or reminder notifications. You can also adjust permissions in iOS Settings → Notifications → Wird.</p>
+
+      <h3>How do I download a reciter for offline listening?</h3>
+      <p>On the <strong>Quran</strong> tab, tap the reciter's name beneath the Mushaf, then tap the download arrow beside any reciter. Complete Qur'an downloads prefer Wi-Fi by default and can be paused or resumed anytime.</p>
+
+      <h3>How do I manage or delete downloaded audio?</h3>
+      <p>Open the <strong>Reciter</strong> sheet by tapping the reciter's name beneath the Mushaf. Downloaded reciters display their local storage size and a <strong>Delete</strong> button; when downloading another reciter, you can keep both or safely replace an existing download.</p>
+
+      <h3>How do I reset or delete locally stored data?</h3>
+      <p>To clear Prayer Insights history, open <strong>Prayer → Prayer Insights → Clear Prayer History</strong>. Uninstalling Wird removes all local reading progress, counters, downloaded audio, bookmarks, and preferences from your device.</p>
+
+      <h3>How do I report incorrect content or technical issues?</h3>
+      <p>Open <strong>Prayer → Info button (ⓘ) → About Wird</strong> and tap <strong>Report a correction</strong>, <strong>Suggestions</strong>, or <strong>Support</strong>, or email us directly at <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a>.</p>
+    </section>
+
+    <section id="arabic" class="card ar" lang="ar">
+      <h2>الأسئلة الشائعة والدعم الفني</h2>
+
+      <h3>كيف أختار مدينتي؟</h3>
+      <p>افتح تبويب <strong>الصلاة</strong> واضغط على اسم المدينة داخل البطاقة الرئيسية لاختيار مدينتك دون حاجة لصلاحية الموقع الجغرافي.</p>
+
+      <h3>كيف أفعّل تنبيهات الصلاة والأذكار؟</h3>
+      <p>افتح <strong>الصلاة ← الإعدادات (أيقونة الترس)</strong> لتفعيل تنبيهات كل صلاة أو الأذكار حسب رغبتك، وتأكد من السماح بالإشعارات في إعدادات جهازك.</p>
+
+      <h3>كيف أحمّل قارئًا للاستماع دون إنترنت؟</h3>
+      <p>من تبويب <strong>القرآن</strong> اضغط على اسم القارئ أسفل المصحف، ثم اضغط زر التحميل بجانب القارئ المطلوب (يفضّل شبكة Wi-Fi افتراضيًا ويمكن إيقافه واستئنافه).</p>
+
+      <h3>كيف أدير التلاوات المحمّلة أو أحذفها؟</h3>
+      <p>من نافذة اختيار القارئ نفسها ستظهر المساحة المستخدمة لكل قارئ محمّل مع خيار <strong>حذف</strong>، وعند تحميل قارئ جديد يمكنك الاحتفاظ بكليهما أو استبدال قارئ سابق.</p>
+
+      <h3>كيف أمسح بياناتي المحفوظة محليًا؟</h3>
+      <p>لمسح سجل إحصاءات الصلاة افتح <strong>الصلاة ← إحصاءات الصلاة ← مسح السجل</strong>. كما أن حذف التطبيق يزيل جميع البيانات والملفات المحمّلة بالكامل من جهازك.</p>
+
+      <h3>كيف أُبلغ عن خطأ أو أتواصل للدعم؟</h3>
+      <p>من <strong>الصلاة ← (ⓘ) ← عن تطبيق ورد</strong> أو عبر البريد: <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a>.</p>
+    </section>
+  </main>
+</body>
+</html>

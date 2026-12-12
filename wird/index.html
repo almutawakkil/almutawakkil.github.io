@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wird — ورد</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f6f5f0;
+      --surface: #ffffff;
+      --border: rgba(0, 0, 0, 0.09);
+      --ink: #1a1a18;
+      --muted: #5c5a54;
+      --accent: #1f6b57;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1b1a18;
+        --surface: #22211f;
+        --border: rgba(255, 255, 255, 0.1);
+        --ink: #f2efe8;
+        --muted: #b0aca2;
+        --accent: #4aa58b;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 2rem 1.25rem 3.5rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    .hero {
+      text-align: center;
+      padding: 1.5rem 0 2rem;
+    }
+    .icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 22px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+    }
+    .ar {
+      font-family: "Amiri", "Traditional Arabic", serif;
+      direction: rtl;
+    }
+    h1 { font-size: 1.9rem; margin: 0.9rem 0 0.25rem; }
+    .tagline { color: var(--muted); margin: 0 0 1.25rem; }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.75rem 1.25rem;
+      margin-top: 0.75rem;
+    }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.35rem 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+    h2 { font-size: 1.15rem; margin: 0 0 0.65rem; }
+    ul { margin: 0.5rem 0 0; padding-inline-start: 1.25rem; color: var(--muted); }
+    li { margin-bottom: 0.35rem; }
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <img class="icon" src="./icon.png" alt="Wird App Icon">
+      <h1>Wird — <span class="ar">ورد</span></h1>
+      <p class="tagline">A simple, quiet companion for the Qur'an, daily adhkār, and prayer times.</p>
+      <p class="tagline ar" lang="ar" style="font-size:1.2rem;">تطبيق هادئ لقراءة القرآن الكريم والأذكار اليومية ومتابعة مواقيت الصلاة.</p>
+      <div class="nav-links">
+        <a href="./support/">Support · الدعم الفني</a>
+        <a href="./privacy/">Privacy Policy · سياسة الخصوصية</a>
+        <a href="https://almutawakkil.github.io/">Al-Mutawakkil · المتوكل</a>
+      </div>
+    </header>
+
+    <section class="card">
+      <h2>English</h2>
+      <p>Wird brings together what is essential for daily worship without user accounts, advertising, subscriptions, or digital distractions.</p>
+      <ul>
+        <li>Authentic 604-page 1441 AH Madinah Mushaf with Cream and Dark themes.</li>
+        <li>Continuous recitation and full offline downloads across five reciters.</li>
+        <li>Eight reviewed collections of daily adhkār and supplications with counters.</li>
+        <li>Offline prayer times, local reminders, and private on-device insights.</li>
+      </ul>
+    </section>
+
+    <section class="card ar" lang="ar">
+      <h2 style="font-size:1.35rem;">العربية</h2>
+      <p>يجمع تطبيق «ورد» ما يحتاجه المسلم في يومه من عبادة بهدوء وبساطة، بلا حسابات ولا إعلانات ولا اشتراكات.</p>
+      <ul>
+        <li>مصحف المدينة النبوية ١٤٤١ هـ (٦٠٤ صفحات) بالمظهر الكريمي والداكن.</li>
+        <li>تلاوة متصلة مع إمكانية تحميل القراء كاملين للاستماع دون إنترنت.</li>
+        <li>ثماني مجموعات للأذكار والأدعية اليومية بتصميم مريح وعدادات واضحة.</li>
+        <li>مواقيت الصلاة دون إنترنت وتنبيهات محلية وإحصاءات خاصة محفوظة على جهازك فقط.</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>A personal project by Al-Mutawakkil · <a href="mailto:almutawakkil.contact@gmail.com">almutawakkil.contact@gmail.com</a></p>
+    </footer>
+  </main>
+</body>
+</html>

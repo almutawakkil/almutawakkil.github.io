@@ -1,0 +1,14 @@
+{
+  "announcements": [
+    {
+      "id": "wird-v1-welcome-example",
+      "enabled": false,
+      "titleEn": "A note from Wird",
+      "messageEn": "Thank you for using Wird. You can dismiss or disable notices anytime.",
+      "titleAr": "تنبيه من ورد",
+      "messageAr": "شكرًا لاستخدامك تطبيق ورد. يمكنك إغلاق الإعلانات أو تعطيلها في أي وقت.",
+      "publishedAt": "2026-12-11T00:00:00Z",
+      "expiresAt": "2027-01-11T00:00:00Z"
+    }
+  ]
+}
